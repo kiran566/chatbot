@@ -1,0 +1,280 @@
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', 'Roboto', 'Open Sans', sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.navbar {
+  background-color: #202123;
+  height: 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+  user-select: none;
+}
+
+.logosec {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logosec h1 {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #fff;
+}
+
+.logo img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  filter: invert(100%);
+  border: none;
+}
+#hamburger{
+  all:unset;
+  width: 30px;
+  height:30px
+  border:none;
+}
+
+
+.right-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.share-btn {
+  background-color: #2a2a2a;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.share-btn:hover {
+  background-color: #3b3b3b;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile .logo img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  filter: none;
+}
+
+.username {
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Main container holding sidebar + chat + input */
+.main-container {
+  flex: 1;
+  display: flex;
+  height: calc(100vh - 56px);
+  overflow: hidden;
+  background-color: #121212;
+}
+
+/* Sidebar */
+.side-bar {
+  width: 280px;
+  background-color: #202123;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  border-right: 1px solid #333;
+}
+
+.side-bar h2 {
+  margin-bottom: 16px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+.chat-hist {
+  list-style: none;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.chat-hist li {
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  background-color: #2a2a2a;
+  cursor: pointer;
+  color: #ccc;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-hist li:hover,
+.chat-hist li.active {
+  background-color: #3e3e3e;
+  color: #fff;
+}
+
+/* Chat box */
+.chat-box {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #121212;
+}
+
+.chat-box > .message-user {
+  max-width: 70%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  line-height: 1.4;
+  font-size: 1rem;
+  align-self: flex-end;
+  background: #10a37f;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.chat-box > .message-bot {
+  max-width: 70%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  line-height: 1.4;
+  font-size: 1rem;
+  align-self: flex-start;
+  background: #2a2a2a;
+  color: #ddd;
+  border-bottom-left-radius: 4px;
+}
+/* Input form fixed at bottom */
+#input-form {
+  position: absolute;
+  bottom: 0;
+  left: 280px; /* width of sidebar */
+  right: 0;
+  background-color: #202123;
+  padding: 16px 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border-top: 1px solid #333;
+  z-index: 100;
+}
+
+#user-input {
+  flex-grow: 1;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background-color: #121212;
+  color: #fff;
+  caret-color: #10a37f;
+}
+
+#user-input::placeholder {
+  color: #888;
+}
+
+#input-form button {
+  all:unset;
+  background-color:none;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Style for the SEND button */
+#input-form button[type="submit"] {
+  background-color: #10a37f;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 1rem;
+}
+
+#input-form button[type="submit"]:hover {
+  background-color: #0e8c6f;
+}
+
+
+
+/* === New Chat Button === */
+.new-chat-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  width: 100%;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.new-chat-btn:hover {
+  background-color: #3e8e41;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .side-bar {
+    display: none;
+  }
+  #input-form {
+    left: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .navbar h1 {
+    font-size: 1rem;
+  }
+  .right-nav .username {
+    display: none;
+  }
+  .share-btn {
+    padding: 6px 10px;
+  }
+}

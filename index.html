@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ChatBot
+    
+  </title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet"/>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logosec">
+      <button id="hamburger" class="logo">
+        <img src="./image/chatbot1.jpeg" alt="Menu" />
+      </button>
+      <h1>CHATBOT</h1>
+    </div>
+    <div class="right-nav">
+      <button class="share-btn">Share</button>
+      <div class="profile">
+        <span class="logo"><img src="./image/user.jpeg" alt="User" /></span>
+        <span class="username">Kiran</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main layout -->
+  <div class="main-container">
+
+    <!-- Sidebar -->
+    <div class="side-bar">
+
+  <!-- New Chat Button -->
+  <button id="new-chat-btn" class="new-chat-btn">+ New Chat</button>
+
+      <h2>Chat History</h2>
+      <ul class="chat-hist" id="chat-hist">
+        
+      </ul>
+    </div>
+
+    <!-- Chat Box -->
+    <div class="chat-box" id="chat-box">
+      <!-- Sample static messages -->
+    </div>
+
+    <!-- Input form -->
+    <form id="input-form">
+      <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off" />
+      <button type="submit">SEND</button>
+    </form>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="./script.js"></script>
+
+</body>
+</html>
